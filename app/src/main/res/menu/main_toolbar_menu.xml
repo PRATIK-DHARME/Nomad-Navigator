@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_theme"
+        android:title="@string/menu_theme"
+        app:showAsAction="always"
+        app:actionLayout="@layout/menu_item_theme" />
+
+    <item
+        android:id="@+id/action_saved"
+        android:icon="@drawable/ic_bookmark"
+        android:title="@string/menu_saved"
+        app:showAsAction="always" />
+</menu>

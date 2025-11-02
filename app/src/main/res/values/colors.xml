@@ -1,0 +1,9 @@
+<resources>
+    <color name="seed">#2B59FF</color>
+    <color name="primaryLight">#4F6DFF</color>
+    <color name="secondaryLight">#72B6FF</color>
+    <color name="ic_launcher_background">#2B59FF</color>
+    <color name="user_marker">#1E88E5</color>
+    <color name="destination_marker">#E53935</color>
+    <color name="maps_button_text">#1E4E8C</color>
+</resources>
